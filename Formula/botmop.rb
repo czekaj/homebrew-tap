@@ -3,28 +3,28 @@
 class Botmop < Formula
   desc "Reclaim space from idle Git worktrees used by coding agents"
   homepage "https://github.com/czekaj/botmop"
-  version "0.3.17"
+  version "0.3.18"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/czekaj/botmop/releases/download/v0.3.17/botmop-0.3.17-aarch64-apple-darwin.tar.gz"
-      sha256 "a070cdcf84559a7784bd43f2b4a1cd645e82f612259b299846e062364abc51be"
+      url "https://github.com/czekaj/botmop/releases/download/v0.3.18/botmop-0.3.18-aarch64-apple-darwin.tar.gz"
+      sha256 "1514d2ed10a55102abee4f0a08c533de3343b0bf7e4e6196aec1178e662edf92"
     end
     on_intel do
-      url "https://github.com/czekaj/botmop/releases/download/v0.3.17/botmop-0.3.17-x86_64-apple-darwin.tar.gz"
-      sha256 "d8b4b7061c28168efb452251f90f7f0633b9c52378afd0a8370e284fefe04f11"
+      url "https://github.com/czekaj/botmop/releases/download/v0.3.18/botmop-0.3.18-x86_64-apple-darwin.tar.gz"
+      sha256 "fa337c77db7d0cac48536489c899c46f3cafa8c697c2477b945127b72c84ae37"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/czekaj/botmop/releases/download/v0.3.17/botmop-0.3.17-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b19a60a6fb6f6e4e2940a269ee1d58208f30555f6911526179894d4b1ba118a2"
+      url "https://github.com/czekaj/botmop/releases/download/v0.3.18/botmop-0.3.18-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b44d8d50257cfaa914fce0a2e55f006bb8e627c256aefc36932ad6bd5e27a4e4"
     end
     on_intel do
-      url "https://github.com/czekaj/botmop/releases/download/v0.3.17/botmop-0.3.17-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4bb0ac956f0b1f49ef48accbde8bd7f9b489b7e8116da2d69a300039afc36115"
+      url "https://github.com/czekaj/botmop/releases/download/v0.3.18/botmop-0.3.18-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "79b45b406ba8cb953df7fe17be737ea667c95ee7e3d4d4e1303df4aabd175060"
     end
   end
 
